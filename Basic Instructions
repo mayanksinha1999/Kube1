@@ -1,0 +1,1 @@
+chmod 400 <keypair name> ------------------------Use key pair of EC2 instance to access
