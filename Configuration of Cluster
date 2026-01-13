@@ -1,0 +1,12 @@
+// Commands in Git Bash
+
+mkdir kind_cluster
+vim config.yml or vim config.yaml
+press i ------- to start writing in git bash
+
+
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+
+nodes:
+- role: control-plane
